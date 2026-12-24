@@ -153,7 +153,7 @@ psutil==7.0.0
 py-cpuinfo==9.0.0
 pyarrow==20.0.0
 pycodestyle==2.14.0
-pycountry==24.6.1
+pycountry==26.2.16
 pycparser==2.22
 pydantic==2.11.7
 pydantic-settings==2.10.1
