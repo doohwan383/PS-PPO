@@ -16,7 +16,7 @@ attrs==25.3.0
 bcrypt==4.3.0
 bitsandbytes==0.46.1
 blake3==1.0.5
-cachetools==6.1.0
+cachetools==7.3.6
 certifi==2025.7.9
 cffi==1.17.1
 chardet==5.2.0
